@@ -1,7 +1,7 @@
 import { createSlice } from "@reduxjs/toolkit";
 
 const initialState = {
-  kategoriSoalSkda: "default"
+  kategoriSoalSkda: "default",
 };
 
 const kategoriSoalSkdaSlice = createSlice({
@@ -10,9 +10,8 @@ const kategoriSoalSkdaSlice = createSlice({
   reducers: {
     setKategoriSoalSkda: (state, action) => {
       state.kategoriSoalSkdaShow = action.payload;
-    }
-
-  }
+    },
+  },
 });
 
 export const { setKategoriSoalSkda } = kategoriSoalSkdaSlice.actions;

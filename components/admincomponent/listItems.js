@@ -1,23 +1,23 @@
-import * as React from 'react';
-import ListItemButton from '@mui/material/ListItemButton';
-import ListItemIcon from '@mui/material/ListItemIcon';
-import ListItemText from '@mui/material/ListItemText';
-import DashboardIcon from '@mui/icons-material/Dashboard';
-import NoteAddIcon from '@mui/icons-material/NoteAdd';
-import AssignmentIcon from '@mui/icons-material/Assignment';
-import LogoutIcon from '@mui/icons-material/Logout';
-import Link from 'next/link';
-import { useRouter } from 'next/router';
-import SweatAlertTimer from '@/config/SweatAlert/timer';
-import ExpandLess from '@mui/icons-material/ExpandLess';
-import ExpandMore from '@mui/icons-material/ExpandMore';
-import Collapse from '@mui/material/Collapse';
-import List from '@mui/material/List';
-import PlaylistAddCheckIcon from '@mui/icons-material/PlaylistAddCheck';
-import PlaylistAddIcon from '@mui/icons-material/PlaylistAdd';
-import DnsIcon from '@mui/icons-material/Dns';
-import FactCheckIcon from '@mui/icons-material/FactCheck';
-import { signOut } from 'next-auth/react'
+import * as React from "react";
+import ListItemButton from "@mui/material/ListItemButton";
+import ListItemIcon from "@mui/material/ListItemIcon";
+import ListItemText from "@mui/material/ListItemText";
+import DashboardIcon from "@mui/icons-material/Dashboard";
+import NoteAddIcon from "@mui/icons-material/NoteAdd";
+import AssignmentIcon from "@mui/icons-material/Assignment";
+import LogoutIcon from "@mui/icons-material/Logout";
+import Link from "next/link";
+import { useRouter } from "next/router";
+import SweatAlertTimer from "@/config/SweatAlert/timer";
+import ExpandLess from "@mui/icons-material/ExpandLess";
+import ExpandMore from "@mui/icons-material/ExpandMore";
+import Collapse from "@mui/material/Collapse";
+import List from "@mui/material/List";
+import PlaylistAddCheckIcon from "@mui/icons-material/PlaylistAddCheck";
+import PlaylistAddIcon from "@mui/icons-material/PlaylistAdd";
+import DnsIcon from "@mui/icons-material/Dns";
+import FactCheckIcon from "@mui/icons-material/FactCheck";
+import { signOut } from "next-auth/react";
 
 export default function mainListItems() {
   const router = useRouter();
@@ -34,9 +34,9 @@ export default function mainListItems() {
   };
 
   const handleLogout = () => {
-    signOut({ callbackUrl: '/login' });
+    signOut({ callbackUrl: "/login" });
     SweatAlertTimer("Logout Sucessfully", "success");
-  }
+  };
 
   return (
     <>
@@ -44,10 +44,13 @@ export default function mainListItems() {
         <ListItemIcon>
           <DashboardIcon />
         </ListItemIcon>
-        <Link href="/admin/dashboard" style={{
-          textDecoration: 'none',
-          color: 'inherit',
-        }}>
+        <Link
+          href="/admin/dashboard"
+          style={{
+            textDecoration: "none",
+            color: "inherit",
+          }}
+        >
           <ListItemText primary="Dashboard" />
         </Link>
       </ListItemButton>
@@ -64,10 +67,13 @@ export default function mainListItems() {
             <ListItemIcon>
               <PlaylistAddCheckIcon />
             </ListItemIcon>
-            <Link href="/admin/createAssesment/toep" style={{
-              textDecoration: 'none',
-              color: 'inherit',
-            }}>
+            <Link
+              href="/admin/createAssesment/toep"
+              style={{
+                textDecoration: "none",
+                color: "inherit",
+              }}
+            >
               <ListItemText primary="Buat Soal TOEP" />
             </Link>
           </ListItemButton>
@@ -75,10 +81,13 @@ export default function mainListItems() {
             <ListItemIcon>
               <PlaylistAddCheckIcon />
             </ListItemIcon>
-            <Link href="/admin/createAssesment/skda" style={{
-              textDecoration: 'none',
-              color: 'inherit',
-            }}>
+            <Link
+              href="/admin/createAssesment/skda"
+              style={{
+                textDecoration: "none",
+                color: "inherit",
+              }}
+            >
               <ListItemText primary="Buat Soal TKDA" />
             </Link>
           </ListItemButton>
@@ -86,10 +95,13 @@ export default function mainListItems() {
             <ListItemIcon>
               <PlaylistAddIcon />
             </ListItemIcon>
-            <Link href="/admin/createAssesment/excelFile" style={{
-              textDecoration: 'none',
-              color: 'inherit',
-            }}>
+            <Link
+              href="/admin/createAssesment/excelFile"
+              style={{
+                textDecoration: "none",
+                color: "inherit",
+              }}
+            >
               <ListItemText primary="Import Soal Excel" />
             </Link>
           </ListItemButton>
@@ -108,10 +120,13 @@ export default function mainListItems() {
             <ListItemIcon>
               <DnsIcon />
             </ListItemIcon>
-            <Link href="/admin/assesment/toep" style={{
-              textDecoration: 'none',
-              color: 'inherit',
-            }}>
+            <Link
+              href="/admin/assesment/toep"
+              style={{
+                textDecoration: "none",
+                color: "inherit",
+              }}
+            >
               <ListItemText primary="Daftar Soal TOEP" />
             </Link>
           </ListItemButton>
@@ -119,10 +134,13 @@ export default function mainListItems() {
             <ListItemIcon>
               <FactCheckIcon />
             </ListItemIcon>
-            <Link href="/admin/assesment/skda" style={{
-              textDecoration: 'none',
-              color: 'inherit',
-            }}>
+            <Link
+              href="/admin/assesment/skda"
+              style={{
+                textDecoration: "none",
+                color: "inherit",
+              }}
+            >
               <ListItemText primary="Daftar Soal SKDA" />
             </Link>
           </ListItemButton>
@@ -135,6 +153,5 @@ export default function mainListItems() {
         <ListItemText primary="Logout" onClick={handleLogout} />
       </ListItemButton>
     </>
-  )
-};
-
+  );
+}
